@@ -66,9 +66,8 @@ The output will be shown in "execute" tab of CMS in "Reports and Logs" section w
 This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook. Result of each schema will be delegated to each sheet.
 
 **Focus of this Extension is:**
-* Boundary definitions – Entry-End Points, Data Functions
+* Boundary definitions – Entry-End Points
 * Configurations
-* Large SCC Group
 * Smell Test
     * Artifact Coverage Ratio
     * Empty Transaction 
