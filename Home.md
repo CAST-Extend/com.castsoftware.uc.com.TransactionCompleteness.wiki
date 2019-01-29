@@ -70,8 +70,9 @@ This extension contains a set of queries which will be run against the Schema of
 * Configurations
 * Large SCC Group
 * Smell Test
-    * Uncovered Artifacts
-    * Empty Transaction Ratio
+    * Artifact Coverage Ratio
+    * Empty Transaction 
+    * TFP/DFP Ratio
 * Excluded Data Entities
 * Deleted or ignored Transactional Functions
 * Deleted or ignored Data Functions
@@ -85,7 +86,7 @@ This extension contains a set of queries which will be run against the Schema of
 * List of Data Functions that have been adjusted
 * List of ignored or deleted Data Functions
 * List Transactions reaching Data functions
-* Coverage by Artifact Type
+
 
 
 
