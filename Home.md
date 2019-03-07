@@ -13,10 +13,11 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#Analysis)
    - [Checks to be performed upon analysis](#Checks)
 - [What results can you expect?](#expect)
-- [Using Bat File](#Bat)   
+- [How to use Bat File](#Bat)   
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
+- [Version](#VR)
 
 ## **Introduction**
 
@@ -87,7 +88,7 @@ This extension contains a set of queries which will be run against the Schema of
 * List Transactions reaching Data functions
 
 <a name="Bat"></a>
-## Using Bat File
+## How to use Bat File
 If we forgot to use the extension during analysis/snapshot time, in that situation we can use the bat tool to get the same output.
 Points to check before using bat tool.
 1. Bat tool will be available in the same extension which has been downloaded from the CASTEXTEND/Extension Downloader with the name of "castsoftware.uc.TransactionCompleteness".
@@ -104,8 +105,9 @@ Points to check before using bat tool.
 ## Limitations and potential enhancements
 add any if known enhancement
 
+<a name="VR"></a>
 ## Versions
-Version 1.0.2 Release Notes
+Version 1.0.2 Added Bat tool file 
 
 <a name="RN"></a>
 ##  Release Notes
