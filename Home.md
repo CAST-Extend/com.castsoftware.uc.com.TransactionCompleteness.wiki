@@ -32,7 +32,7 @@ This extension should be used compulsorily for every application which will be s
 <a name="AIPcompatibility"></a>
 ## CAST AIP compatibility
 
-This extension is tested on 8.3.x
+This extension is tested on 8.3.5
 
 <a name="SupportedDBMS"></a>
 ## Supported DBMS servers
@@ -55,11 +55,11 @@ FP supported license key to be used
 
 <a name="Analysis"></a>
 ### Analysis processing
-The extension will work at application level (after all analyzers)
+The extension will work after snapshot level (after all analyzers)
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
-The output will be shown in "execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
+The output will be shown in "Execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
 
 <a name="expect"></a>
 ## What results can you expect?
@@ -111,4 +111,4 @@ Version 1.0.2 Added Bat tool file
 
 <a name="RN"></a>
 ##  Release Notes
-First public version
+Version 1.0.3 Updated Report name
