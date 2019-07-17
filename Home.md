@@ -16,6 +16,7 @@ The extension is published under GNU LGPL v3 open source license
 - [How to use Bat File](#Bat)   
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Bug Fix List](#Bug)
 - [Release Notes](#RN)
 - [Version](#VR)
 
@@ -100,6 +101,10 @@ Points to check before using bat tool.
 <a name="KnownIssues"></a>
 ## Known issues
 * none reported. Please report the issues to tooling team
+
+<a name="Bug"></a>
+## Bug Fix List
+
 
 <a name="Limitations"></a>
 ## Limitations and potential enhancements
